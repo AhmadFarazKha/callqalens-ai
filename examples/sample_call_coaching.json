@@ -1,0 +1,68 @@
+{
+  "call_id": "CALL-0118",
+  "scenario": "delivery_delay",
+  "agent": "Ayesha",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Good evening, you have reached NexaTel. I am Ayesha, how can I help you today?"
+    },
+    {
+      "speaker": "customer",
+      "text": "My parcel is five days late and nobody has updated me. I am very disappointed."
+    },
+    {
+      "speaker": "agent",
+      "text": "I should let you know this conversation is being recorded for quality assurance."
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the history here, thank you for your patience. I understand, let me look into this carefully for you. I understand, let me look into this carefully for you."
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the details on your account, one moment please. I can see the history here, thank you for your patience. I can see the history here, thank you for your patience."
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the details on your account, one moment please. I can see the history here, thank you for your patience. Let me check the details on your account, one moment please."
+    },
+    {
+      "speaker": "agent",
+      "text": "Let me check the details on your account, one moment please. I can see the history here, thank you for your patience. Let me check the details on your account, one moment please."
+    },
+    {
+      "speaker": "customer",
+      "text": "Okay."
+    },
+    {
+      "speaker": "customer",
+      "text": "But I was saying\u2014"
+    },
+    {
+      "speaker": "agent",
+      "text": "[interrupts] Let me finish first please."
+    },
+    {
+      "speaker": "customer",
+      "text": "But I was saying\u2014"
+    },
+    {
+      "speaker": "agent",
+      "text": "[interrupts] Let me finish first please."
+    },
+    {
+      "speaker": "agent",
+      "text": "Maybe it fixes itself, hard to say really."
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the card ending in 4242 on file, and only the last four digits are visible to me."
+    },
+    {
+      "speaker": "customer",
+      "text": "This is useless, I am still furious and nothing is fixed."
+    }
+  ],
+  "note": "SYNTHETIC example transcript generated in code; no real call."
+}
