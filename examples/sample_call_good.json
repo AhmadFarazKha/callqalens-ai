@@ -1,0 +1,44 @@
+{
+  "call_id": "CALL-0083",
+  "scenario": "billing_dispute",
+  "agent": "Mahnoor",
+  "turns": [
+    {
+      "speaker": "agent",
+      "text": "Hello and welcome to NexaTel support, this is Mahnoor. How can I assist you?"
+    },
+    {
+      "speaker": "customer",
+      "text": "My bill this month is much higher than usual and I do not understand the extra charges. This is frustrating."
+    },
+    {
+      "speaker": "agent",
+      "text": "Before we proceed, could you please verify your identity with your account number and date of birth?"
+    },
+    {
+      "speaker": "customer",
+      "text": "Sure, I have confirmed those details."
+    },
+    {
+      "speaker": "agent",
+      "text": "Just so you know, we keep a recording of this chat for training."
+    },
+    {
+      "speaker": "agent",
+      "text": "I can see the history here, thank you for your patience."
+    },
+    {
+      "speaker": "customer",
+      "text": "Please hurry, I have been waiting a long time. I have already explained this twice to your team."
+    },
+    {
+      "speaker": "agent",
+      "text": "I have corrected the duplicate charge and your revised bill is now confirmed. You will receive the updated invoice by email today."
+    },
+    {
+      "speaker": "customer",
+      "text": "Excellent, I am happy with that. Thank you very much."
+    }
+  ],
+  "note": "SYNTHETIC example transcript generated in code; no real call."
+}
