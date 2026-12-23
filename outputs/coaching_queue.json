@@ -1,0 +1,1893 @@
+[
+  {
+    "call_id": "CALL-0236",
+    "agent": "Ayesha",
+    "scenario": "billing_dispute",
+    "score": 50,
+    "grade": "F",
+    "priority": 105,
+    "failed_checks": [
+      "required_disclosure",
+      "resolution",
+      "talk_ratio",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Close with a confirmed fix or dated next step",
+      "Balance talk time: listen more / explain more",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 1
+  },
+  {
+    "call_id": "CALL-0102",
+    "agent": "Hassan",
+    "scenario": "refund_request",
+    "score": 65,
+    "grade": "D",
+    "priority": 90,
+    "failed_checks": [
+      "greeting",
+      "identity_verification",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Verify identity before touching the account",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 2
+  },
+  {
+    "call_id": "CALL-0226",
+    "agent": "Ayesha",
+    "scenario": "plan_change",
+    "score": 65,
+    "grade": "D",
+    "priority": 90,
+    "failed_checks": [
+      "required_disclosure",
+      "talk_ratio",
+      "interruptions",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Balance talk time: listen more / explain more",
+      "Let the customer finish; stop interrupting",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 3
+  },
+  {
+    "call_id": "CALL-0153",
+    "agent": "Mahnoor",
+    "scenario": "refund_request",
+    "score": 60,
+    "grade": "D",
+    "priority": 80,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 4
+  },
+  {
+    "call_id": "CALL-0118",
+    "agent": "Ayesha",
+    "scenario": "delivery_delay",
+    "score": 45,
+    "grade": "F",
+    "priority": 70,
+    "failed_checks": [
+      "identity_verification",
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 5
+  },
+  {
+    "call_id": "CALL-0145",
+    "agent": "Hassan",
+    "scenario": "refund_request",
+    "score": 70,
+    "grade": "C",
+    "priority": 70,
+    "failed_checks": [
+      "resolution",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 6
+  },
+  {
+    "call_id": "CALL-0228",
+    "agent": "Fatima",
+    "scenario": "delivery_delay",
+    "score": 50,
+    "grade": "F",
+    "priority": 65,
+    "failed_checks": [
+      "required_disclosure",
+      "resolution",
+      "sentiment_trajectory",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 7
+  },
+  {
+    "call_id": "CALL-0092",
+    "agent": "Mahnoor",
+    "scenario": "refund_request",
+    "score": 80,
+    "grade": "B",
+    "priority": 60,
+    "failed_checks": [
+      "greeting",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 8
+  },
+  {
+    "call_id": "CALL-0110",
+    "agent": "Hassan",
+    "scenario": "plan_change",
+    "score": 65,
+    "grade": "D",
+    "priority": 60,
+    "failed_checks": [
+      "greeting",
+      "required_disclosure",
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Give the recording/quality disclosure up front",
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 9
+  },
+  {
+    "call_id": "CALL-0128",
+    "agent": "Mahnoor",
+    "scenario": "service_outage",
+    "score": 80,
+    "grade": "B",
+    "priority": 60,
+    "failed_checks": [
+      "greeting",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 10
+  },
+  {
+    "call_id": "CALL-0166",
+    "agent": "Bilal",
+    "scenario": "service_outage",
+    "score": 55,
+    "grade": "F",
+    "priority": 60,
+    "failed_checks": [
+      "required_disclosure",
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 11
+  },
+  {
+    "call_id": "CALL-0167",
+    "agent": "Bilal",
+    "scenario": "plan_change",
+    "score": 55,
+    "grade": "F",
+    "priority": 60,
+    "failed_checks": [
+      "required_disclosure",
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 12
+  },
+  {
+    "call_id": "CALL-0179",
+    "agent": "Mahnoor",
+    "scenario": "service_outage",
+    "score": 55,
+    "grade": "F",
+    "priority": 60,
+    "failed_checks": [
+      "identity_verification",
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 13
+  },
+  {
+    "call_id": "CALL-0193",
+    "agent": "Hassan",
+    "scenario": "service_outage",
+    "score": 65,
+    "grade": "D",
+    "priority": 60,
+    "failed_checks": [
+      "greeting",
+      "required_disclosure",
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Give the recording/quality disclosure up front",
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 14
+  },
+  {
+    "call_id": "CALL-0240",
+    "agent": "Ayesha",
+    "scenario": "billing_dispute",
+    "score": 55,
+    "grade": "F",
+    "priority": 60,
+    "failed_checks": [
+      "required_disclosure",
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 15
+  },
+  {
+    "call_id": "CALL-0082",
+    "agent": "Fatima",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 55,
+    "failed_checks": [
+      "interruptions",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Let the customer finish; stop interrupting",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 16
+  },
+  {
+    "call_id": "CALL-0107",
+    "agent": "Hassan",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 55,
+    "failed_checks": [
+      "interruptions",
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "Let the customer finish; stop interrupting",
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 17
+  },
+  {
+    "call_id": "CALL-0113",
+    "agent": "Fatima",
+    "scenario": "password_reset",
+    "score": 70,
+    "grade": "C",
+    "priority": 55,
+    "failed_checks": [
+      "identity_verification",
+      "escalation_handling",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account",
+      "Honour supervisor requests; warm-transfer",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 18
+  },
+  {
+    "call_id": "CALL-0086",
+    "agent": "Fatima",
+    "scenario": "refund_request",
+    "score": 60,
+    "grade": "D",
+    "priority": 50,
+    "failed_checks": [
+      "resolution",
+      "escalation_handling",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Honour supervisor requests; warm-transfer",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 19
+  },
+  {
+    "call_id": "CALL-0098",
+    "agent": "Mahnoor",
+    "scenario": "password_reset",
+    "score": 90,
+    "grade": "A",
+    "priority": 50,
+    "failed_checks": [
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 20
+  },
+  {
+    "call_id": "CALL-0112",
+    "agent": "Usman",
+    "scenario": "refund_request",
+    "score": 75,
+    "grade": "C",
+    "priority": 50,
+    "failed_checks": [
+      "required_disclosure",
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 21
+  },
+  {
+    "call_id": "CALL-0124",
+    "agent": "Fatima",
+    "scenario": "service_outage",
+    "score": 90,
+    "grade": "A",
+    "priority": 50,
+    "failed_checks": [
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 22
+  },
+  {
+    "call_id": "CALL-0127",
+    "agent": "Mahnoor",
+    "scenario": "refund_request",
+    "score": 90,
+    "grade": "A",
+    "priority": 50,
+    "failed_checks": [
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 23
+  },
+  {
+    "call_id": "CALL-0152",
+    "agent": "Fatima",
+    "scenario": "service_outage",
+    "score": 90,
+    "grade": "A",
+    "priority": 50,
+    "failed_checks": [
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 24
+  },
+  {
+    "call_id": "CALL-0154",
+    "agent": "Mahnoor",
+    "scenario": "password_reset",
+    "score": 60,
+    "grade": "D",
+    "priority": 50,
+    "failed_checks": [
+      "resolution",
+      "escalation_handling",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Honour supervisor requests; warm-transfer",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 25
+  },
+  {
+    "call_id": "CALL-0168",
+    "agent": "Usman",
+    "scenario": "billing_dispute",
+    "score": 75,
+    "grade": "C",
+    "priority": 50,
+    "failed_checks": [
+      "required_disclosure",
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 26
+  },
+  {
+    "call_id": "CALL-0191",
+    "agent": "Hassan",
+    "scenario": "refund_request",
+    "score": 90,
+    "grade": "A",
+    "priority": 50,
+    "failed_checks": [
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 27
+  },
+  {
+    "call_id": "CALL-0235",
+    "agent": "Ayesha",
+    "scenario": "password_reset",
+    "score": 75,
+    "grade": "C",
+    "priority": 50,
+    "failed_checks": [
+      "identity_verification",
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account",
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 28
+  },
+  {
+    "call_id": "CALL-0239",
+    "agent": "Usman",
+    "scenario": "password_reset",
+    "score": 90,
+    "grade": "A",
+    "priority": 50,
+    "failed_checks": [
+      "pii_leakage"
+    ],
+    "coaching_actions": [
+      "URGENT: never speak full identifiers; masked only"
+    ],
+    "rank": 29
+  },
+  {
+    "call_id": "CALL-0095",
+    "agent": "Bilal",
+    "scenario": "refund_request",
+    "score": 70,
+    "grade": "C",
+    "priority": 45,
+    "failed_checks": [
+      "greeting",
+      "required_disclosure",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Give the recording/quality disclosure up front",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 30
+  },
+  {
+    "call_id": "CALL-0176",
+    "agent": "Mahnoor",
+    "scenario": "service_outage",
+    "score": 55,
+    "grade": "F",
+    "priority": 45,
+    "failed_checks": [
+      "greeting",
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 31
+  },
+  {
+    "call_id": "CALL-0104",
+    "agent": "Mahnoor",
+    "scenario": "delivery_delay",
+    "score": 60,
+    "grade": "D",
+    "priority": 40,
+    "failed_checks": [
+      "greeting",
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 32
+  },
+  {
+    "call_id": "CALL-0123",
+    "agent": "Usman",
+    "scenario": "refund_request",
+    "score": 75,
+    "grade": "C",
+    "priority": 40,
+    "failed_checks": [
+      "greeting",
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Verify identity before touching the account"
+    ],
+    "rank": 33
+  },
+  {
+    "call_id": "CALL-0185",
+    "agent": "Ayesha",
+    "scenario": "service_outage",
+    "score": 60,
+    "grade": "D",
+    "priority": 40,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 34
+  },
+  {
+    "call_id": "CALL-0089",
+    "agent": "Hassan",
+    "scenario": "service_outage",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 35
+  },
+  {
+    "call_id": "CALL-0091",
+    "agent": "Ayesha",
+    "scenario": "billing_dispute",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 36
+  },
+  {
+    "call_id": "CALL-0099",
+    "agent": "Mahnoor",
+    "scenario": "plan_change",
+    "score": 80,
+    "grade": "B",
+    "priority": 35,
+    "failed_checks": [
+      "required_disclosure",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 37
+  },
+  {
+    "call_id": "CALL-0109",
+    "agent": "Bilal",
+    "scenario": "service_outage",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 38
+  },
+  {
+    "call_id": "CALL-0122",
+    "agent": "Usman",
+    "scenario": "delivery_delay",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 39
+  },
+  {
+    "call_id": "CALL-0131",
+    "agent": "Usman",
+    "scenario": "service_outage",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "greeting",
+      "resolution",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Close with a confirmed fix or dated next step",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 40
+  },
+  {
+    "call_id": "CALL-0135",
+    "agent": "Hassan",
+    "scenario": "service_outage",
+    "score": 75,
+    "grade": "C",
+    "priority": 35,
+    "failed_checks": [
+      "greeting",
+      "escalation_handling",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Honour supervisor requests; warm-transfer",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 41
+  },
+  {
+    "call_id": "CALL-0147",
+    "agent": "Fatima",
+    "scenario": "refund_request",
+    "score": 80,
+    "grade": "B",
+    "priority": 35,
+    "failed_checks": [
+      "required_disclosure",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 42
+  },
+  {
+    "call_id": "CALL-0151",
+    "agent": "Mahnoor",
+    "scenario": "password_reset",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 43
+  },
+  {
+    "call_id": "CALL-0161",
+    "agent": "Fatima",
+    "scenario": "plan_change",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 44
+  },
+  {
+    "call_id": "CALL-0171",
+    "agent": "Hassan",
+    "scenario": "delivery_delay",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 45
+  },
+  {
+    "call_id": "CALL-0182",
+    "agent": "Mahnoor",
+    "scenario": "service_outage",
+    "score": 80,
+    "grade": "B",
+    "priority": 35,
+    "failed_checks": [
+      "required_disclosure",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 46
+  },
+  {
+    "call_id": "CALL-0196",
+    "agent": "Mahnoor",
+    "scenario": "password_reset",
+    "score": 65,
+    "grade": "D",
+    "priority": 35,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 47
+  },
+  {
+    "call_id": "CALL-0199",
+    "agent": "Fatima",
+    "scenario": "service_outage",
+    "score": 80,
+    "grade": "B",
+    "priority": 35,
+    "failed_checks": [
+      "required_disclosure",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 48
+  },
+  {
+    "call_id": "CALL-0212",
+    "agent": "Hassan",
+    "scenario": "delivery_delay",
+    "score": 75,
+    "grade": "C",
+    "priority": 35,
+    "failed_checks": [
+      "greeting",
+      "escalation_handling",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Honour supervisor requests; warm-transfer",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 49
+  },
+  {
+    "call_id": "CALL-0225",
+    "agent": "Fatima",
+    "scenario": "password_reset",
+    "score": 80,
+    "grade": "B",
+    "priority": 35,
+    "failed_checks": [
+      "required_disclosure",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 50
+  },
+  {
+    "call_id": "CALL-0084",
+    "agent": "Hassan",
+    "scenario": "delivery_delay",
+    "score": 70,
+    "grade": "C",
+    "priority": 30,
+    "failed_checks": [
+      "greeting",
+      "resolution"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Close with a confirmed fix or dated next step"
+    ],
+    "rank": 51
+  },
+  {
+    "call_id": "CALL-0085",
+    "agent": "Usman",
+    "scenario": "delivery_delay",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 52
+  },
+  {
+    "call_id": "CALL-0090",
+    "agent": "Usman",
+    "scenario": "delivery_delay",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 53
+  },
+  {
+    "call_id": "CALL-0097",
+    "agent": "Hassan",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 54
+  },
+  {
+    "call_id": "CALL-0105",
+    "agent": "Hassan",
+    "scenario": "refund_request",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 55
+  },
+  {
+    "call_id": "CALL-0114",
+    "agent": "Usman",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 56
+  },
+  {
+    "call_id": "CALL-0125",
+    "agent": "Ayesha",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 57
+  },
+  {
+    "call_id": "CALL-0134",
+    "agent": "Bilal",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 58
+  },
+  {
+    "call_id": "CALL-0136",
+    "agent": "Hassan",
+    "scenario": "delivery_delay",
+    "score": 70,
+    "grade": "C",
+    "priority": 30,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 59
+  },
+  {
+    "call_id": "CALL-0142",
+    "agent": "Mahnoor",
+    "scenario": "refund_request",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 60
+  },
+  {
+    "call_id": "CALL-0149",
+    "agent": "Mahnoor",
+    "scenario": "delivery_delay",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 61
+  },
+  {
+    "call_id": "CALL-0155",
+    "agent": "Usman",
+    "scenario": "plan_change",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 62
+  },
+  {
+    "call_id": "CALL-0157",
+    "agent": "Mahnoor",
+    "scenario": "billing_dispute",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 63
+  },
+  {
+    "call_id": "CALL-0159",
+    "agent": "Usman",
+    "scenario": "refund_request",
+    "score": 80,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "greeting",
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 64
+  },
+  {
+    "call_id": "CALL-0163",
+    "agent": "Ayesha",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 65
+  },
+  {
+    "call_id": "CALL-0169",
+    "agent": "Fatima",
+    "scenario": "plan_change",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 66
+  },
+  {
+    "call_id": "CALL-0175",
+    "agent": "Mahnoor",
+    "scenario": "service_outage",
+    "score": 80,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "greeting",
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 67
+  },
+  {
+    "call_id": "CALL-0177",
+    "agent": "Ayesha",
+    "scenario": "plan_change",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 68
+  },
+  {
+    "call_id": "CALL-0181",
+    "agent": "Bilal",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 69
+  },
+  {
+    "call_id": "CALL-0183",
+    "agent": "Fatima",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 70
+  },
+  {
+    "call_id": "CALL-0184",
+    "agent": "Bilal",
+    "scenario": "delivery_delay",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 71
+  },
+  {
+    "call_id": "CALL-0186",
+    "agent": "Fatima",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 72
+  },
+  {
+    "call_id": "CALL-0192",
+    "agent": "Mahnoor",
+    "scenario": "billing_dispute",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 73
+  },
+  {
+    "call_id": "CALL-0195",
+    "agent": "Fatima",
+    "scenario": "plan_change",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 74
+  },
+  {
+    "call_id": "CALL-0200",
+    "agent": "Ayesha",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 75
+  },
+  {
+    "call_id": "CALL-0206",
+    "agent": "Bilal",
+    "scenario": "billing_dispute",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 76
+  },
+  {
+    "call_id": "CALL-0213",
+    "agent": "Bilal",
+    "scenario": "service_outage",
+    "score": 70,
+    "grade": "C",
+    "priority": 30,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 77
+  },
+  {
+    "call_id": "CALL-0216",
+    "agent": "Ayesha",
+    "scenario": "billing_dispute",
+    "score": 70,
+    "grade": "C",
+    "priority": 30,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 78
+  },
+  {
+    "call_id": "CALL-0217",
+    "agent": "Fatima",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 79
+  },
+  {
+    "call_id": "CALL-0218",
+    "agent": "Fatima",
+    "scenario": "refund_request",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 80
+  },
+  {
+    "call_id": "CALL-0220",
+    "agent": "Hassan",
+    "scenario": "plan_change",
+    "score": 70,
+    "grade": "C",
+    "priority": 30,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 81
+  },
+  {
+    "call_id": "CALL-0222",
+    "agent": "Usman",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "required_disclosure"
+    ],
+    "coaching_actions": [
+      "Give the recording/quality disclosure up front"
+    ],
+    "rank": 82
+  },
+  {
+    "call_id": "CALL-0223",
+    "agent": "Bilal",
+    "scenario": "billing_dispute",
+    "score": 70,
+    "grade": "C",
+    "priority": 30,
+    "failed_checks": [
+      "resolution",
+      "sentiment_trajectory"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Acknowledge frustration; end on recovery"
+    ],
+    "rank": 83
+  },
+  {
+    "call_id": "CALL-0231",
+    "agent": "Mahnoor",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 30,
+    "failed_checks": [
+      "identity_verification"
+    ],
+    "coaching_actions": [
+      "Verify identity before touching the account"
+    ],
+    "rank": 84
+  },
+  {
+    "call_id": "CALL-0237",
+    "agent": "Hassan",
+    "scenario": "billing_dispute",
+    "score": 70,
+    "grade": "C",
+    "priority": 30,
+    "failed_checks": [
+      "greeting",
+      "resolution"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Close with a confirmed fix or dated next step"
+    ],
+    "rank": 85
+  },
+  {
+    "call_id": "CALL-0081",
+    "agent": "Usman",
+    "scenario": "service_outage",
+    "score": 75,
+    "grade": "C",
+    "priority": 25,
+    "failed_checks": [
+      "resolution",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 86
+  },
+  {
+    "call_id": "CALL-0158",
+    "agent": "Ayesha",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 25,
+    "failed_checks": [
+      "escalation_handling",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 87
+  },
+  {
+    "call_id": "CALL-0172",
+    "agent": "Hassan",
+    "scenario": "service_outage",
+    "score": 85,
+    "grade": "B",
+    "priority": 25,
+    "failed_checks": [
+      "escalation_handling",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 88
+  },
+  {
+    "call_id": "CALL-0187",
+    "agent": "Ayesha",
+    "scenario": "password_reset",
+    "score": 85,
+    "grade": "B",
+    "priority": 25,
+    "failed_checks": [
+      "escalation_handling",
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer",
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 89
+  },
+  {
+    "call_id": "CALL-0232",
+    "agent": "Fatima",
+    "scenario": "delivery_delay",
+    "score": 85,
+    "grade": "B",
+    "priority": 25,
+    "failed_checks": [
+      "escalation_handling",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 90
+  },
+  {
+    "call_id": "CALL-0234",
+    "agent": "Fatima",
+    "scenario": "delivery_delay",
+    "score": 85,
+    "grade": "B",
+    "priority": 25,
+    "failed_checks": [
+      "escalation_handling",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 91
+  },
+  {
+    "call_id": "CALL-0121",
+    "agent": "Fatima",
+    "scenario": "refund_request",
+    "score": 90,
+    "grade": "A",
+    "priority": 20,
+    "failed_checks": [
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 92
+  },
+  {
+    "call_id": "CALL-0140",
+    "agent": "Usman",
+    "scenario": "password_reset",
+    "score": 90,
+    "grade": "A",
+    "priority": 20,
+    "failed_checks": [
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 93
+  },
+  {
+    "call_id": "CALL-0143",
+    "agent": "Ayesha",
+    "scenario": "password_reset",
+    "score": 90,
+    "grade": "A",
+    "priority": 20,
+    "failed_checks": [
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 94
+  },
+  {
+    "call_id": "CALL-0146",
+    "agent": "Usman",
+    "scenario": "password_reset",
+    "score": 80,
+    "grade": "B",
+    "priority": 20,
+    "failed_checks": [
+      "resolution"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step"
+    ],
+    "rank": 95
+  },
+  {
+    "call_id": "CALL-0148",
+    "agent": "Fatima",
+    "scenario": "plan_change",
+    "score": 80,
+    "grade": "B",
+    "priority": 20,
+    "failed_checks": [
+      "resolution"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step"
+    ],
+    "rank": 96
+  },
+  {
+    "call_id": "CALL-0174",
+    "agent": "Bilal",
+    "scenario": "delivery_delay",
+    "score": 90,
+    "grade": "A",
+    "priority": 20,
+    "failed_checks": [
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 97
+  },
+  {
+    "call_id": "CALL-0204",
+    "agent": "Mahnoor",
+    "scenario": "password_reset",
+    "score": 80,
+    "grade": "B",
+    "priority": 20,
+    "failed_checks": [
+      "resolution"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step"
+    ],
+    "rank": 98
+  },
+  {
+    "call_id": "CALL-0221",
+    "agent": "Ayesha",
+    "scenario": "plan_change",
+    "score": 80,
+    "grade": "B",
+    "priority": 20,
+    "failed_checks": [
+      "resolution"
+    ],
+    "coaching_actions": [
+      "Close with a confirmed fix or dated next step"
+    ],
+    "rank": 99
+  },
+  {
+    "call_id": "CALL-0224",
+    "agent": "Ayesha",
+    "scenario": "delivery_delay",
+    "score": 90,
+    "grade": "A",
+    "priority": 20,
+    "failed_checks": [
+      "escalation_handling"
+    ],
+    "coaching_actions": [
+      "Honour supervisor requests; warm-transfer"
+    ],
+    "rank": 100
+  },
+  {
+    "call_id": "CALL-0117",
+    "agent": "Hassan",
+    "scenario": "refund_request",
+    "score": 85,
+    "grade": "B",
+    "priority": 15,
+    "failed_checks": [
+      "greeting",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 101
+  },
+  {
+    "call_id": "CALL-0130",
+    "agent": "Fatima",
+    "scenario": "billing_dispute",
+    "score": 90,
+    "grade": "A",
+    "priority": 10,
+    "failed_checks": [
+      "greeting"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call"
+    ],
+    "rank": 102
+  },
+  {
+    "call_id": "CALL-0138",
+    "agent": "Fatima",
+    "scenario": "delivery_delay",
+    "score": 90,
+    "grade": "A",
+    "priority": 10,
+    "failed_checks": [
+      "talk_ratio",
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Balance talk time: listen more / explain more",
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 103
+  },
+  {
+    "call_id": "CALL-0165",
+    "agent": "Bilal",
+    "scenario": "service_outage",
+    "score": 90,
+    "grade": "A",
+    "priority": 10,
+    "failed_checks": [
+      "greeting"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call"
+    ],
+    "rank": 104
+  },
+  {
+    "call_id": "CALL-0170",
+    "agent": "Mahnoor",
+    "scenario": "service_outage",
+    "score": 90,
+    "grade": "A",
+    "priority": 10,
+    "failed_checks": [
+      "greeting"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call"
+    ],
+    "rank": 105
+  },
+  {
+    "call_id": "CALL-0198",
+    "agent": "Bilal",
+    "scenario": "password_reset",
+    "score": 90,
+    "grade": "A",
+    "priority": 10,
+    "failed_checks": [
+      "greeting"
+    ],
+    "coaching_actions": [
+      "Open with name + company greeting on every call"
+    ],
+    "rank": 106
+  },
+  {
+    "call_id": "CALL-0126",
+    "agent": "Ayesha",
+    "scenario": "password_reset",
+    "score": 95,
+    "grade": "A",
+    "priority": 5,
+    "failed_checks": [
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 107
+  },
+  {
+    "call_id": "CALL-0173",
+    "agent": "Fatima",
+    "scenario": "billing_dispute",
+    "score": 95,
+    "grade": "A",
+    "priority": 5,
+    "failed_checks": [
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 108
+  },
+  {
+    "call_id": "CALL-0180",
+    "agent": "Hassan",
+    "scenario": "service_outage",
+    "score": 95,
+    "grade": "A",
+    "priority": 5,
+    "failed_checks": [
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 109
+  },
+  {
+    "call_id": "CALL-0202",
+    "agent": "Mahnoor",
+    "scenario": "service_outage",
+    "score": 95,
+    "grade": "A",
+    "priority": 5,
+    "failed_checks": [
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 110
+  },
+  {
+    "call_id": "CALL-0205",
+    "agent": "Hassan",
+    "scenario": "password_reset",
+    "score": 95,
+    "grade": "A",
+    "priority": 5,
+    "failed_checks": [
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 111
+  },
+  {
+    "call_id": "CALL-0214",
+    "agent": "Bilal",
+    "scenario": "plan_change",
+    "score": 95,
+    "grade": "A",
+    "priority": 5,
+    "failed_checks": [
+      "interruptions"
+    ],
+    "coaching_actions": [
+      "Let the customer finish; stop interrupting"
+    ],
+    "rank": 112
+  },
+  {
+    "call_id": "CALL-0219",
+    "agent": "Ayesha",
+    "scenario": "service_outage",
+    "score": 95,
+    "grade": "A",
+    "priority": 5,
+    "failed_checks": [
+      "talk_ratio"
+    ],
+    "coaching_actions": [
+      "Balance talk time: listen more / explain more"
+    ],
+    "rank": 113
+  }
+]
