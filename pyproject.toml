@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "callqalens-ai"
+version = "1.0.0"
+description = "Voice-agent / call-center QA evaluation: per-call scorecards, PII-leakage detection, ranked coaching queue, precision/recall vs ground truth (synthetic labelled transcripts)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+dependencies = ["Pillow>=10.0"]
+
+[project.scripts]
+callqalens = "callqalens.cli:main"
+
+[tool.setuptools]
+packages = ["callqalens"]
